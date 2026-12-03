@@ -1,70 +1,33 @@
-👩🏽‍💻 Hello, World! I’m Mayra
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=moraesmayra"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=moraesmayra&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-room?username=moraesmayra&mode=dark&v=2026-11-11" width="100%" alt="Mayra Moraes's pixel studio" />
+</picture></a>
 
-Developer in progress...
+<sub>The window shows the weather in Rio de Janeiro right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
 
-I’m a Computer Engineering student passionate about technology, software development and continuous learning.
+<a href="https://github.com/moraesmayra">GitHub</a>
 
-Currently building my skills, exploring new technologies and turning ideas into code.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=moraesmayra&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/studio-about?username=moraesmayra&mode=dark&v=2026-11-11" width="100%" alt="About Mayra Moraes: Frontend or full-stack engineer" />
+</picture>
 
-* 🎓 Computer Engineering student
-* 💻 Interested in software development and innovation
-* 🌱 Always learning and improving my coding skills
-* 🚀 Working on personal projects and practical challenges
-* 🎯 Goal: Become a better developer every day
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-hud?username=moraesmayra&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-hud?username=moraesmayra&mode=dark&v=2026-11-11" width="100%" alt="Commits, pull requests, stars and best streak" />
+</picture>
 
-⸻
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=moraesmayra&title=%3E+Projects&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-header?username=moraesmayra&title=%3E+Projects&mode=dark&v=2026-11-11" width="100%" alt="Projects" />
+</picture>
 
-🛠️ Technologies & Tools
+<a href="https://github.com/moraesmayra/moraesmayra"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=moraesmayra&i=0&r=moraesmayra&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=moraesmayra&i=0&r=moraesmayra&mode=dark&v=2026-11-11" width="49%" alt="moraesmayra: " /></picture></a> <a href="https://github.com/moraesmayra/lojasdejujubas"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=moraesmayra&i=1&r=lojasdejujubas&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=moraesmayra&i=1&r=lojasdejujubas&mode=dark&v=2026-11-11" width="49%" alt="lojasdejujubas: " /></picture></a>
+<a href="https://github.com/moraesmayra/mayraplus"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=moraesmayra&i=2&r=mayraplus&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=moraesmayra&i=2&r=mayraplus&mode=dark&v=2026-11-11" width="49%" alt="mayraplus: " /></picture></a>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,react,html,css,c,git,github,vscode&theme=dark" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-log?username=moraesmayra&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/studio-log?username=moraesmayra&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-⸻
-
-📌 What I’m working on
-
-* Improving my programming logic and problem-solving skills.
-* Developing projects with JavaScript and React.
-* Practicing Python and C.
-* Learning more about software development and good coding practices.
-* Building a portfolio that reflects my progress.
-
-⸻
-
-📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=moraesmayra&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moraesmayra&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
-⸻
-
-🐍 My Contribution Journey
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moraesmayra/moraesmayra/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/moraesmayra/moraesmayra/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/moraesmayra/moraesmayra/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
-⸻
-
-📫 Let’s Connect!
-
-<p align="left">
-  <a href="https://github.com/moraesmayra">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-⸻
-
-<p align="center">
-  <i>"Every expert was once a beginner."</i>
-  <br/>
-  <b>Building my future, one commit at a time. 💚</b>
-</p>
+<sub>Pixel Studio · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=moraesmayra">GitSkins</a></sub>
